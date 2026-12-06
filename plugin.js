@@ -47,8 +47,8 @@
   var testSource = {
     getVideo() {
       return {
-        title: "Big Buck Bunny \u2014 \u0442\u0435\u0441\u0442\u043E\u0432\u044B\u0439 \u0442\u0440\u0435\u0439\u043B\u0435\u0440",
-        url: "https://media.w3.org/2010/05/bunny/trailer.mp4"
+        title: "Sintel \u2014 \u0442\u0435\u0441\u0442\u043E\u0432\u043E\u0435 \u0432\u0438\u0434\u0435\u043E",
+        url: "https://mdn.github.io/shared-assets/videos/sintel-short.mp4"
       };
     }
   };
